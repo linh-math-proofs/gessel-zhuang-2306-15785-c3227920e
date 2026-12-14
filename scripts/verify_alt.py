@@ -43,7 +43,7 @@ import mpmath as mp
 from mpmath import iv
 
 RUN_DIR = os.path.dirname(os.path.abspath(__file__))
-S2_DIR = os.path.join(RUN_DIR, "scripts", "pi_s2")
+S2_DIR = RUN_DIR
 if S2_DIR not in sys.path:
     sys.path.insert(0, S2_DIR)
 
