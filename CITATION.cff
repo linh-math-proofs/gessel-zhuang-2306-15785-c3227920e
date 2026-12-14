@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this work or its formalization, please cite it as below."
+title: "Real-Rootedness of the Gessel–Zhuang Two-Sided Peak Slices"
+version: "1.0.0"
+type: software
+authors:
+  - given-names: "Linh V. H."
+    family-names: "Le"
+    orcid: "https://orcid.org/0009-0009-4743-5806"
+abstract: "Gessel and Zhuang conjectured that the distributions of the inverse peak number and the inverse left peak number over permutations of [n] with a fixed number of peaks, left peaks, or up-down runs, and of the inverse peak number over permutations with a fixed number of biruns, are all real-rooted. We prove this for every n ≥ 1 and every slice. A quadratic change of variables turns the negative roots of each slice polynomial into the positive zeros of an alternating Dirichlet series whose coefficients are coefficient extractions from six families of signed-word polynomials. We show these signed-word polynomials are real-rooted and interlacing by a partial-fraction Herglotz argument. Two exact representations of the Dirichlet series, a finite residue sum and a Poisson–Laplace pole series, then force the required number of sign changes. For n ≥ 300 this is done by explicit analytic bounds, several of them certified by interval arithmetic. For n ≤ 299 all 224,848 slices are certified by exact integer sign alternation."
+license: "Apache-2.0"
+repository-code: "https://github.com/linh-math-proofs/gessel-zhuang-2306-15785-c3227920e"
+date-released: "2026-12-14"
+doi: "10.5281/zenodo.25203430"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25203430"
+    description: "Zenodo Concept DOI (always resolves to the latest version)"
+keywords:
+  - "mathematics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "real-rooted polynomials"
+  - "permutation statistics"
+  - "peaks"
+  - "inverse statistics"
+  - "enriched P-partitions"
+  - "interlacing"
+references:
+  - type: article
+    title: "Two-sided permutation statistics via symmetric functions"
+    authors:
+      - given-names: "Ira M."
+        family-names: "Gessel"
+      - given-names: "Yan"
+        family-names: "Zhuang"
+    year: 2023
+    identifiers:
+      - type: other
+        value: "arXiv:2306.15785"
+        description: "arXiv identifier of the source problem"
+    url: "https://arxiv.org/abs/2306.15785"
